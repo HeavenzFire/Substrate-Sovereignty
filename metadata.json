@@ -1,0 +1,5 @@
+{
+  "name": "Substrate Sovereignty",
+  "description": "A local-first execution environment that anchors digital fragments directly to the V8 engine, bypassing legacy transient systems.",
+  "requestFramePermissions": []
+}
